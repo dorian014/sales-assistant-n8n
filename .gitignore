@@ -4,6 +4,10 @@
 credentials.json
 *-credentials.json
 secrets/
+secrets.md
+
+# Workflow files with API keys
+workflows/novaai-sales-assistant.json
 
 # API Keys
 *apikey*
