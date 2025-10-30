@@ -68,9 +68,7 @@ The workflow uses direct HTTP requests to Gemini API. The API key is embedded in
 **To update the API key:**
 1. Click on **"Gemini AI - Process Message"** node
 2. Find the query parameter named `key`
-3. Update the value to your Gemini API key
-
-**Current API Key** (in workflow): `AIzaSyCiEBa2W9MJUEOzZvDMAi3wqhX1mnK1_u4`
+3. Update the value to your Gemini API key from https://aistudio.google.com/apikey
 
 ### Step 4: Activate Workflow
 
